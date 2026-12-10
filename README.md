@@ -9,6 +9,13 @@
 
 </div>
 
+> [!TIP]
+> **More from the author**
+> - **[Omninvent Open](https://github.com/omninvent/omninvent-open)**: AI engineering for intelligent devices, from a one-line idea to a complete design, with the first end-to-end benchmark for the field.
+> - **[WorldSeed](https://github.com/AIScientists-Dev/WorldSeed)**: a multi-agent world engine where AI agents live, talk, compete and ally.
+>
+> Follow on [YouTube](https://www.youtube.com/@MorphMindAI) and [Rednote](#follow-the-author).
+
 ## Why we built this
 
 Some of us write a lot of papers and grant proposals, and our team started using AI to help with
@@ -119,3 +126,13 @@ claims to evidence while preserving the author's scholarly voice.
 ## License
 
 MIT.
+
+## Star history
+
+<a href="https://www.star-history.com/#aiscientists-dev/academic-humanizer&Date"><img src="https://api.star-history.com/svg?repos=aiscientists-dev/academic-humanizer&type=Date" alt="Star history of academic-humanizer" width="600"></a>
+
+## Follow the author
+
+[YouTube @MorphMindAI](https://www.youtube.com/@MorphMindAI) · Rednote: scan the code below.
+
+<img src="assets/rednote-qr.jpg" alt="Rednote QR code" width="180">
