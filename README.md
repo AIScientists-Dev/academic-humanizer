@@ -7,6 +7,8 @@
 &nbsp;![skill](https://img.shields.io/badge/skill-papers_and_grant_proposals-1c1a15?style=flat-square)
 &nbsp;![built by](https://img.shields.io/badge/built_by-NSF,_CAREER,_NIH_R01-555?style=flat-square)
 
+Created by [Jie Ding](https://jding.org)
+
 </div>
 
 > [!TIP]
